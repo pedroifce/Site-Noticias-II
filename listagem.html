@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listagem - Pedro Notícias</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">PN</div>
+        <h1>Pedro Notícias</h1>
+        <p>Gerenciamento de notícias</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="listagem.html">Listagem</a></li>
+            <li><a href="cadastro.html">Cadastrar Notícia</a></li>
+            <li>
+                <a href="https://developer.mozilla.org/pt-BR/"
+                   target="_blank" rel="noopener noreferrer">
+                    MDN Web Docs
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <h2>Notícias cadastradas</h2>
+
+        <p>Confira abaixo as notícias disponíveis no portal.</p>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Categoria</th>
+                    <th>Título</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>Front-end</td>
+                    <td>Novas tecnologias transformam o desenvolvimento web</td>
+                    <td>
+                        <a class="acao editar" href="cadastro.html">Editar</a>
+                        <a class="acao apagar" href="#"
+                           onclick="return confirm('Deseja apagar esta notícia?')">Apagar</a>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Front-end</td>
+                    <td>Inteligência artificial ganha espaço no Front-end</td>
+                    <td>
+                        <a class="acao editar" href="cadastro.html">Editar</a>
+                        <a class="acao apagar" href="#"
+                           onclick="return confirm('Deseja apagar esta notícia?')">Apagar</a>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Back-end</td>
+                    <td>A importância dos bancos de dados no desenvolvimento</td>
+                    <td>
+                        <a class="acao editar" href="cadastro.html">Editar</a>
+                        <a class="acao apagar" href="#"
+                           onclick="return confirm('Deseja apagar esta notícia?')">Apagar</a>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Back-end</td>
+                    <td>Linguagens de programação utilizadas no Back-end</td>
+                    <td>
+                        <a class="acao editar" href="cadastro.html">Editar</a>
+                        <a class="acao apagar" href="#"
+                           onclick="return confirm('Deseja apagar esta notícia?')">Apagar</a>
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+        <a class="link-voltar" href="index.html">
+            Voltar para a página inicial
+        </a>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Pedro Notícias - Autor: Pedro Henrique</p>
+        <p>Portal de notícias sobre Desenvolvimento Web.</p>
+    </footer>
+
+</body>
+</html>

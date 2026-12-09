@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - Pedro Notícias</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">PN</div>
+        <h1>Pedro Notícias</h1>
+        <p>Cadastro de novas notícias</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="listagem.html">Listagem</a></li>
+            <li><a href="cadastro.html">Cadastrar Notícia</a></li>
+            <li>
+                <a href="https://developer.mozilla.org/pt-BR/"
+                   target="_blank" rel="noopener noreferrer">
+                    MDN Web Docs
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <h2>Formulário de Cadastro</h2>
+
+        <p>Preencha os campos abaixo para cadastrar uma nova notícia.</p>
+
+        <br>
+
+        <form action="#" method="post" enctype="multipart/form-data">
+
+            <label for="categoria">Categoria:</label>
+
+            <select id="categoria" name="categoria" required>
+                <option value="">Selecione uma categoria</option>
+                <option value="Front-end">Front-end</option>
+                <option value="Back-end">Back-end</option>
+            </select>
+
+            <label for="titulo">Título da notícia:</label>
+
+            <input type="text"
+                   id="titulo"
+                   name="titulo"
+                   placeholder="Digite o título da notícia"
+                   required>
+
+            <label for="data">Data de publicação:</label>
+
+            <input type="date"
+                   id="data"
+                   name="data"
+                   required>
+
+            <label for="texto">Texto da notícia:</label>
+
+            <textarea id="texto"
+                      name="texto"
+                      rows="7"
+                      placeholder="Digite o conteúdo da notícia"
+                      required></textarea>
+
+            <label for="foto">Foto da notícia:</label>
+
+            <input type="file"
+                   id="foto"
+                   name="foto"
+                   accept="image/*"
+                   required>
+
+            <button type="submit">Cadastrar notícia</button>
+
+            <button type="reset" class="botao-limpar">
+                Limpar formulário
+            </button>
+
+        </form>
+
+        <a class="link-voltar" href="index.html">
+            Voltar para a página inicial
+        </a>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Pedro Notícias - Autor: Pedro Henrique</p>
+        <p>Portal de notícias sobre Desenvolvimento Web.</p>
+    </footer>
+
+</body>
+</html>
