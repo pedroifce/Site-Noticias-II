@@ -1,1 +1,533 @@
 
+/* ==========================================
+   PEDRO NOTICIAS
+   CSS PRINCIPAL
+   ========================================== */
+
+/* CONFIGURACOES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f7fa;
+    color: #263445;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* ==========================================
+   CABECALHO
+   ========================================== */
+
+header,
+.cabecalho-principal {
+    background-color: #102a43;
+    color: white;
+    padding: 25px 5%;
+}
+
+.cabecalho-principal {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.logo-principal {
+    width: 65px;
+    height: 65px;
+    background-color: #18a6a6;
+    color: white;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: bold;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+}
+
+.logo-principal:hover {
+    transform: rotate(-5deg) scale(1.05);
+}
+
+.identidade h1 {
+    font-size: 28px;
+    line-height: 1.3;
+    margin-bottom: 3px;
+    letter-spacing: -0.5px;
+}
+
+.identidade p {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+/* ==========================================
+   MENU DE NAVEGACAO
+   ========================================== */
+
+nav {
+    background-color: #173f5f;
+    padding: 15px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #39d0c8;
+}
+
+/* ==========================================
+   CONTEUDO PRINCIPAL
+   ========================================== */
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 35px auto;
+}
+
+/* APRESENTACAO */
+
+.apresentacao {
+    background: linear-gradient(135deg, #102a43, #176b87);
+    color: white;
+    padding: 50px;
+    border-radius: 14px;
+    margin-bottom: 45px;
+    position: relative;
+    overflow: hidden;
+}
+
+.apresentacao h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+    line-height: 1.3;
+}
+
+.apresentacao p {
+    max-width: 650px;
+    color: #e2e8f0;
+}
+
+/* ==========================================
+   SECOES DE NOTICIAS
+   ========================================== */
+
+.titulo-secao {
+    color: #102a43;
+    font-size: 25px;
+    margin: 40px 0 22px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #18a6a6;
+    display: inline-block;
+}
+
+.secao-noticias,
+.lista-noticias {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+}
+
+/* ==========================================
+   CARDS DE NOTICIAS
+   ========================================== */
+
+.cartao-noticia,
+article {
+    background-color: white;
+    border: 1px solid #e8edf2;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(16, 42, 67, 0.05);
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease,
+                border-color 0.35s ease;
+}
+
+.cartao-noticia:hover,
+article:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(16, 42, 67, 0.12);
+    border-color: #cbdde5;
+}
+
+/* IMAGENS DAS NOTICIAS */
+
+.cartao-noticia img,
+article img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: initial;
+    border-radius: 0;
+    margin: 0;
+    transition: transform 0.5s ease;
+}
+
+/* ZOOM SUAVE */
+
+.cartao-noticia:hover img,
+article:hover img {
+    transform: scale(1.035);
+}
+
+/* CONTEUDO DOS CARDS */
+
+.conteudo-noticia {
+    padding: 24px;
+}
+
+.conteudo-noticia h3,
+article h3 {
+    color: #102a43;
+    font-size: 20px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+    transition: color 0.3s ease;
+}
+
+.cartao-noticia:hover h3,
+article:hover h3 {
+    color: #087e8b;
+}
+
+.conteudo-noticia p,
+article p {
+    color: #64748b;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+/* CATEGORIAS */
+
+.categoria-noticia {
+    display: inline-block;
+    background-color: #e0f7f5;
+    color: #087e78;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    transition: background-color 0.3s ease;
+}
+
+.cartao-noticia:hover .categoria-noticia {
+    background-color: #c9f1ed;
+}
+
+/* LINKS DE LEITURA */
+
+.leia-mais {
+    display: inline-block;
+    color: #087e8b;
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 8px;
+    transition: color 0.3s ease;
+}
+
+.leia-mais:hover {
+    color: #102a43;
+}
+
+/* ==========================================
+   FORMULARIO DE CADASTRO
+   ========================================== */
+
+form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(16, 42, 67, 0.06);
+    max-width: 800px;
+    margin: 25px auto;
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    color: #102a43;
+    margin: 18px 0 7px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fff;
+    transition: border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #18a6a6;
+    box-shadow: 0 0 0 3px rgba(24, 166, 166, 0.12);
+}
+
+textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+/* ==========================================
+   BOTOES
+   ========================================== */
+
+button,
+.botao {
+    display: inline-block;
+    background-color: #087e8b;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+button:hover,
+.botao:hover {
+    background-color: #102a43;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(16, 42, 67, 0.15);
+}
+
+.botao-apagar {
+    background-color: #c0392b;
+}
+
+.botao-apagar:hover {
+    background-color: #922b21;
+}
+
+/* ==========================================
+   TABELA DE NOTICIAS
+   ========================================== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin: 25px 0;
+    box-shadow: 0 4px 15px rgba(16, 42, 67, 0.05);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th,
+td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+    background-color: #102a43;
+    color: white;
+}
+
+tr:hover {
+    background-color: #f1fafa;
+}
+
+td a {
+    color: #087e8b;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+/* ==========================================
+   RODAPE
+   ========================================== */
+
+footer,
+.rodape-principal {
+    background-color: #102a43;
+    color: white;
+    text-align: center;
+    padding: 28px 15px;
+    margin-top: 55px;
+}
+
+footer p,
+.rodape-principal p {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+/* ==========================================
+   RESPONSIVIDADE
+   ========================================== */
+
+@media (max-width: 768px) {
+
+    .cabecalho-principal {
+        padding: 20px;
+    }
+
+    .identidade h1 {
+        font-size: 23px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    .secao-noticias,
+    .lista-noticias {
+        grid-template-columns: 1fr;
+    }
+
+    .apresentacao {
+        padding: 30px 22px;
+    }
+
+    .apresentacao h2 {
+        font-size: 25px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th,
+    td {
+        padding: 9px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .cabecalho-principal {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .identidade h1 {
+        font-size: 21px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .titulo-secao {
+        font-size: 22px;
+    }
+
+    form {
+        padding: 20px;
+    }
+
+    table {
+        font-size: 11px;
+    }
+
+    th,
+    td {
+        padding: 7px 5px;
+    }
+}
+
+/* ==========================================
+   ACESSIBILIDADE E IMPRESSAO
+   ========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+@media (hover: none) {
+
+    .cartao-noticia:hover,
+    article:hover {
+        transform: none;
+    }
+
+    .cartao-noticia:hover img,
+    article:hover img {
+        transform: none;
+    }
+}
+
+@media print {
+
+    nav {
+        display: none;
+    }
+
+    body {
+        background-color: white;
+    }
+
+    .cartao-noticia,
+    article {
+        box-shadow: none;
+    }
+}
